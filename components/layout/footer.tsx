@@ -143,7 +143,7 @@ export function Footer() {
                     className="border-t pt-8 flex flex-col sm:flex-row items-center justify-between gap-4"
                 >
                     <p className="text-sm text-muted-foreground text-center sm:text-left">
-                        © {new Date().getFullYear()} StyloFront Tools. Built with ❤️ and StyloFront.
+                        © {new Date().getFullYear()} StyloFront Tools. Made by <a href="https://hitesh.stylofront.com" className="font-medium text-foreground underline-offset-4 hover:underline">Hitesh Odedara</a>.
                     </p>
                     <div className="flex items-center gap-6 text-sm">
                         <Link
