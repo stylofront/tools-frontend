@@ -18,8 +18,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // Base sitemap entries
     const sitemapEntries: MetadataRoute.Sitemap = [
         {
-            url: baseUrl,
-            lastModified: new Date(),
+            url: `${baseUrl}/`,
+            lastModified: new Date('2026-12-27'),
             changeFrequency: 'weekly',
             priority: 1,
         },
@@ -30,8 +30,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
         // Only include available tools
         if (tool.isAvailable) {
             sitemapEntries.push({
-                url: `${baseUrl}${tool.route}`,
-                lastModified: new Date(),
+                url: `${baseUrl}${tool.route}/`,
+                lastModified: new Date('2026-12-27'),
                 changeFrequency: 'monthly',
                 priority: tool.isNew ? 0.9 : 0.8,
             })
